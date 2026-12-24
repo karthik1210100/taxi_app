@@ -38,22 +38,24 @@ It's a portfolio project focused on the front end: clean React component structu
 - **Fares, reviews, and a download CTA** — the sections a real service site would carry.
 - **Working contact form** — controlled React inputs with a submit confirmation state (front-end only; nothing is sent to a server).
 - **Responsive** — Bootstrap 5 grid, mobile through desktop.
-- **CI** — every push builds the app on GitHub Actions.
+- **CI** — every push lints, tests and builds the app on GitHub Actions.
 
 ## Built with
 
 | Area | Tech |
 |---|---|
-| UI | React 19 (Create React App) |
+| UI | React 19 (Vite) |
 | Styling | Bootstrap 5, custom CSS, Font Awesome |
 | Map | React-Leaflet + Leaflet, OpenStreetMap tiles |
-| Tooling | react-scripts, GitHub Actions, GitHub Pages |
+| Tooling | Vite, Vitest, Oxlint, GitHub Actions, GitHub Pages |
 
 ## Getting started
 
 ```bash
-npm install          # first time (use --legacy-peer-deps on newer Node)
-npm start            # dev server at http://localhost:3000
+npm install          # needs the Node version in .nvmrc
+npm start            # dev server at http://localhost:3000/taxi_app/
+npm test             # component tests
+npm run lint         # Oxlint
 npm run build        # production build into ./build
 ```
 
@@ -61,7 +63,7 @@ npm run build        # production build into ./build
 
 ```
 src/
-├── App.js                 # composes the page from section components
+├── App.jsx                # composes the page from section components
 ├── Components/
 │   ├── Booking/           # hero + booking form
 │   ├── Service/           # why-choose grid + Leaflet service map
