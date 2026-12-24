@@ -1,5 +1,3 @@
-import React from "react";
-
 export function Download() {
     return (
         <section className="py-5 bg-red-taxi text-white">

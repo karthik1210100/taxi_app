@@ -1,6 +1,3 @@
-import React from "react";
-
-
 export function Title() {
     return (
         <>
@@ -30,7 +27,7 @@ export function Title() {
                                 <a className="nav-link" href="#contact">Contact</a>
                             </li>
                             <li className="nav-item ms-lg-3">
-                                <a className="btn btn-taxi mt-2 mt-lg-0" href="#book">Book Now</a>
+                                <a className="btn btn-taxi mt-2 mt-lg-0" href="#home">Book Now</a>
                             </li>
                         </ul>
                     </div>
